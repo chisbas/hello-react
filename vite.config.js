@@ -3,6 +3,6 @@ import { defineConfig } from "vite";
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: "/hello-react/",
+  base: '/hello-react/',
   plugins: [react()],
 });
